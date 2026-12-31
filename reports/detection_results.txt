@@ -1,0 +1,24 @@
+=======================================================
+MERIDIAN TECHNOLOGIES - SOC SECURITY ANALYZER
+=======================================================
+Total events analyzed: 1543
+High-severity alerts: 1
+
+[HIGH] SUSPECTED ACCOUNT COMPROMISE
+severity: HIGH
+username: j.smith
+src_ip: 203.0.113.45
+failed_attempts: 40
+successful_login: 2026-12-28T11:04:00
+hostname: VPN-GATEWAY
+
+MITRE ATT&CK:
+T1110 - Brute Force
+T1078 - Valid Accounts (suspected)
+
+Recommended response:
+Investigate and revoke suspicious sessions.
+Reset compromised credentials if confirmed.
+Review MFA and subsequent account activity.
+
+Analysis complete.
