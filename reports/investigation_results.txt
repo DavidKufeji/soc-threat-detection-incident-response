@@ -1,0 +1,31 @@
+============================================================
+MERIDIAN TECHNOLOGIES - INCIDENT INVESTIGATION
+Incident ID: INC-2026-001
+Classification: Suspected Account Compromise
+============================================================
+
+Target account: j.smith
+Suspicious IP: 203.0.113.45
+Total related events: 43
+Failed logins: 40
+Successful events: 3
+First observed: 2026-12-28T11:00:00
+Last observed: 2026-12-28T11:08:00
+
+SYSTEMS OBSERVED:
+- FILE-SERVER-01
+- IDENTITY-SERVER
+- VPN-GATEWAY
+
+EVENT DISTRIBUTION:
+- login: 41
+- privileged_resource_access: 1
+- password_change: 1
+
+SUCCESSFUL ACTIVITY TIMELINE:
+2026-12-28T11:04:00 | login | VPN-GATEWAY
+2026-12-28T11:06:00 | privileged_resource_access | FILE-SERVER-01
+2026-12-28T11:08:00 | password_change | IDENTITY-SERVER
+
+Timeline exported to: /workspaces/soc-threat-detection-incident-response/investigation/incident_timeline.csv
+Investigation complete.
